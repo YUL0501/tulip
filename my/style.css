@@ -1,0 +1,247 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+  
+  <head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>골뱅이 입양주의표</title> 
+    
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="shortcut icon" href="https://i.postimg.cc/9fqYVvxh/logo.png" type="image/x-icon"> 
+  </head>
+  <style>
+  /* 연락처 항목 상자 배경 변경 */
+  .contact-item {
+    background: #ffffff !important; /* 배경색을 하얀색으로 */
+    border: 1px solid #e0e0e0;     /* 테두리를 살짝 넣어서 구분감 주기 */
+    border-radius: 12px;           /* 모서리 둥글게 */
+    padding: 15px;                 /* 내부 여백 */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* 은은한 그림자 */
+  }
+
+  /* 내부 글자 및 아이콘 색상 변경 (하얀 배경에서 잘 보이도록) */
+  .contact-title {
+    color: #555555 !important; /* 제목(Email, KakaoTalk) 색상 */
+  }
+
+  .contact-link {
+    color: #000000 !important; /* 링크 내용 색상 */
+  }
+
+  .icon-box {
+    background: #f0f0f0 !important; /* 아이콘 뒤의 작은 박스 배경 */
+    color: #3a6f8f !important;      /* 아이콘 자체 색상 */
+  }
+</style>
+  <body>
+    
+    <main> 
+      
+      <aside class="sidebar" data-sidebar> 
+        
+        <div class="sidebar-info"> 
+          <figure class="avatar-box"> 
+            <img src="https://i.pinimg.com/1200x/4e/98/8e/4e988e02ecf4e3a17237cc1189d1973a.jpg" alt="avatar" width="80">
+          </figure> 
+          
+          <div class="info-content"> 
+            <h1 class="name" title="000">000</h1> 
+            <p class="title">이것저것하는사람</p> 
+          </div> 
+          
+          <button class="info-more-btn" data-sidebar-btn>
+            <span>↓</span> 
+            <ion-icon name="chevron-down"></ion-icon> 
+          </button> 
+        </div> 
+        
+        <div class="sidebar-info-more"> 
+          
+          <div class="separator"></div> 
+            
+          <ul class="contacts-list"> 
+          
+          <li class="contact-item"> 
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon> 
+            </div> 
+            
+            <div class="contact-info"> 
+              <p class="contact-title">Email</p>
+              <a href="mailto:Son00.goijn@gmail.com" class="contact-link">Son00.goijn@gmail.com
+              </a> 
+            </div> 
+         </li> 
+            
+            <li class="contact-item"> 
+              <div class="icon-box"> 
+                <ion-icon name="chatbubbles-outline"></ion-icon> 
+              </div> 
+              
+              <div class="contact-info">
+                <p class="contact-title">KakaoTalk</p> 
+                <a href="https://open.kakao.com/me/Dance01" class="contact-link" target="_blank">오픈채팅
+                </a>
+              </div>
+            </li> 
+          
+          </ul> 
+          
+          
+          <div class="separator"></div> 
+          <div style="box-sizing: border-box; background: linear-gradient(145deg, #f2f4f5,#a2ddfa); border: 1px solid #ffffff; padding: 12px 15px; width: 100%; border-radius: 12px; font-family: '맑은 고딕', sans-serif; box-shadow: 0 4px 15px rgba(120, 200, 255, 0.3), inset 0 0 8px rgba(255, 255, 255, 0.7);"> <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;"> <div style="flex-shrink: 0;"> 
+            <a href="https://youtu.be/QYpL88jiWFs?si=jkkpKsys7vB15rDM" target="_blank" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: linear-gradient(to bottom,#ffffff, #c9e0f0 ); border-radius: 50%; text-decoration: none; color: #ffffff; font-size: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.15); transition: transform 0.2s ease;"> 
+              <span style="display: block; text-shadow: 1px 1px 3px rgba(0,0,0,0.3); transform: translateX(1px);">▶</span> 
+            </a> 
+            </div> 
+            <div style="flex-grow: 1; min-width: 0;"> 
+              <div style="font-weight: bold; color: #3a6f8f; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 5px;">Iなんです - れるりり</div> <div style="width: 100%; background-color: #ffffff; height: 6px; border-radius: 3px; overflow: hidden; box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);"> 
+              <div style="width: 35%; height: 100%; background-color: #a7e3f2; border-radius: 3px;">
+                
+              </div>
+              </div> 
+            </div> 
+            </div> 
+          </div> 
+        </div> 
+      </aside> 
+     <div class="main-content"> 
+        
+        <nav class="liquid-nav" id="nav">
+    <div class="liquid-glare-container"><div class="liquid-glare" id="glare"></div></div>
+    
+    <div class="nav-items">
+        <div class="active-pill" id="active-pill"></div>
+        
+        <button class="nav-btn active" data-nav-link>사용주의</button>
+        <button class="nav-btn" data-nav-link>장르</button>
+        <button class="nav-btn" data-nav-link>드림</button>
+        <button class="nav-btn" data-nav-link>지뢰</button>
+        <button class="nav-btn" data-nav-link>?</button>
+    </div>
+</nav>
+       
+        <article class="about active" data-page="사용주의"> 
+          <header>
+            <h2 class="h2 article-title">자기소개</h2> 
+          </header> 
+          <section class="about-text">
+            <p>골뱅이라고 불러주세요! /08(고3입니다 ㅠㅠ) 정말로 이것 저것 하는 여성입니다.</p> 
+            <p>장르a에서 이름A로 처음 알게 되신 후에 장르b에서 이름B를 알게 되셨다면 제가 각 장르(a/b) 있을 때는 그 장르에 맞는 이름으로 불러주세요! 그러니깐 제가 장르a에 있는데 이름B로 부르신다면 저는 무시할 거란 소리입니다.. 장르a에 있을때 이름A을 불러주시고 장르b에 있을때 이름B을 불러주시면 감사하겠습니다. ⸝⸝◜࿀◝ ⸝⸝</p> 
+          </section> 
+        </article> 
+
+        <article class="장르" data-page="장르"> 
+          <header> 
+            <h2 class="h2 article-title">장르</h2> 
+          </header> 
+          <section class="about-text">
+            <ul class="service-list"> 
+              <li class="service-item"> 
+                <div class="service-icon-box"> <img src="https://pbs.twimg.com/profile_images/1746061233462358016/96KhstWl_400x400.jpg" alt="icon" width="40"> </div> 
+                <div class="service-content-box"> <h4 class="h4 service-item-title">밀그램</h4> <p class="service-item-text">00오시입니다, 02차애. 밀커 러닝한적있습니다. 밀커 뛰고싶어요 제발 간절해요.</p> </div> 
+              </li> 
+              <li class="service-item"> 
+                <div class="service-icon-box"> <img src="https://i.pinimg.com/736x/23/75/dd/2375dd4101f733749de46583964f0b90.jpg" alt="icon" width="40"> </div> 
+                <div class="service-content-box"> <h4 class="h4 service-item-title">프리티시리즈</h4> <p class="service-item-text">오드,꿈보프,프리파라,채널 등 모든 시리즈를 애호합니다. 프리채널 아스카 루루 최애.</p> </div> 
+              </li> 
+              <li class="service-item"> 
+                <div class="service-icon-box"> <img src="https://i.pinimg.com/1200x/2d/5e/95/2d5e9576fe4872125985884e19646572.jpg" alt="icon" width="40"> </div> 
+                <div class="service-content-box"> <h4 class="h4 service-item-title">ai채팅</h4> <p class="service-item-text">이게 무슨 장르냐고 할수는 있겠지만 오너 이입하지 않습니다. 언급은 없지만 종종 드림 올라옵니다.</p> </div> 
+              </li> 
+              <li class="service-item"> 
+                <div class="service-icon-box"> <img src="https://i.pinimg.com/736x/63/08/b5/6308b5ba53272f562a23b0f8a5e0daeb.jpg" alt="icon" width="40"> </div> 
+                <div class="service-content-box"> <h4 class="h4 service-item-title">보카로</h4> <p class="service-item-text">게키야쿠,카제히키,테토</p> </div> 
+              </li> 
+            </ul> 
+            <ul class="service-list"> 
+              <li class="service-item"> 
+                <div class="service-icon-box"> <img src="https://i.pinimg.com/736x/88/c6/f4/88c6f45e3eb5b7d983f15438bd889a0f.jpg" alt="icon" width="40"> </div> 
+                <div class="service-content-box"> <h4 class="h4 service-item-title">서브(언급이 자주 없는것들)</h4> <p class="service-item-text">리코리스 - 치사토,단간론파 - 나에기,네가죽어 - 케이지,숲속의담 - 담</p> </div> 
+              </li> 
+              <li class="service-item"> 
+                <div class="service-icon-box"> <img src="https://t1.daumcdn.net/cfile/tistory/2237C43F58B5470B0D" alt="icon" width="40"> </div> 
+                <div class="service-content-box"> <h4 class="h4 service-item-title">게임</h4> <p class="service-item-text">최근에 숲속의 작은 마녀 게임을 플레이 하고 있습니다!스포 주의ㅠㅠ 도트게임을 좋아합니다. 추천하는 도트겜이 있다면 속닥 속닥 해주세요.</p> </div> 
+              </li> 
+            </ul> 
+          </section> 
+        </article> 
+
+        <article class="드림" data-page="드림"> 
+          <header> <h2 class="h2 article-title">드림</h2> </header> 
+          <section class="projects"> 
+            <section class="clients"> 
+              <h3 class="h3 clients-title">ai채팅</h3> 
+              <ul class="clients-list has-scrollbar"> 
+                <li class="clients-item"> <a href="#"><img src="https://i.imgur.com/ponGxXB.jpeg" alt="logo"></a> </li> 
+                <li class="clients-item"> <a href="#"><img src="https://i.imgur.com/yKwf4KX.gif" alt="logo"></a> </li> 
+                <li class="clients-item"> <a href="#"><img src="https://i.imgur.com/BlnYTzC.gif" alt="logo"></a> </li> 
+                <li class="clients-item"> <a href="#"><img src="https://i.imgur.com/8x26aaZ.png" alt="logo"></a> </li> 
+              </ul> 
+            </section> 
+          </section> 
+        </article> 
+
+        <article class="지뢰" data-page="지뢰"> 
+          <header> <h2 class="h2 article-title">지뢰</h2> </header> 
+          <section class="blog-posts"> 
+            <ul class="blog-posts-list"> 
+              <li class="blog-post-item"> <p>밀그램 CP 0301, 0103
+                </p> <p>캐치! 티니핑- 완구소비 </p> <p>프리티시리즈 과도한 씨피 ( 기본적으로 씨피를 하진 않습니다. 논씨피로 주로 먹으며 수위가 있거나 선정적인 트윗은 흐린눈합니다.)</p>
+                <a href="#"> <figure class="blog-banner-box"> </figure> </a> 
+              </li> 
+            </ul> 
+          </section> 
+        </article> 
+
+        <article class="?" data-page="?"> 
+          <header> <h2 class="h2 article-title">?</h2> </header> 
+        </article> 
+
+      </div>
+
+<script>
+  const navLinks = document.querySelectorAll("[data-nav-link]"); 
+  const pages = document.querySelectorAll("[data-page]"); 
+  
+  navLinks.forEach((link, index) => { link.addEventListener("click", () => { navLinks.forEach(l => l.classList.remove("active")); link.classList.add("active"); pages.forEach(page => page.classList.remove("active")); pages[index].classList.add("active"); }); }); 
+
+</script> 
+<script>
+  // 사이드바 토글 기능 추가
+const sidebar = document.querySelector("[data-sidebar]");
+const sidebarBtn = document.querySelector("[data-sidebar-btn]");
+
+sidebarBtn.addEventListener("click", function () {
+  sidebar.classList.toggle("active");
+});
+  const navButtons = document.querySelectorAll(".nav-btn");
+  const activePill = document.getElementById("active-pill");
+
+  function movePill(target) {
+    // 캡슐의 너비를 클릭한 버튼의 너비와 같게 만듦
+    activePill.style.width = `${target.offsetWidth}px`;
+    // 캡슐을 버튼의 위치(left)만큼 옆으로 밀어줌
+    activePill.style.transform = `translateX(${target.offsetLeft}px)`;
+  }
+
+  navButtons.forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      // 1. 모든 버튼에서 active 클래스 제거 후 클릭한 버튼에만 추가
+      navButtons.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      // 2. 캡슐 이동 함수 실행
+      movePill(btn);
+
+      // 3. (기존 기능) 페이지 전환 로직이 있다면 여기에 추가
+    });
+  });
+
+  // 페이지 처음 열렸을 때 첫 번째 버튼 위치로 캡슐 세팅
+  window.addEventListener("load", () => {
+    const initialBtn = document.querySelector(".nav-btn.active");
+    if (initialBtn) movePill(initialBtn);
+  });
+</script>
+</body>
